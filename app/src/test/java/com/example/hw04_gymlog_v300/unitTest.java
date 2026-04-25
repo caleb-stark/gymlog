@@ -1,0 +1,33 @@
+package com.example.hw04_gymlog_v300;
+
+import org.junit.Test;
+
+import static org.junit.Assert.*;
+
+import com.example.hw04_gymlog_v300.database.entities.User;
+
+/**
+ * Example local unit test, which will execute on the development machine (host).
+ *
+ * @see <a href="http://d.android.com/tools/testing">Testing documentation</a>
+ */
+public class unitTest {
+    @Test
+    public void validPassword() {
+        User user = new User("admin1", "admin1");
+        assertTrue(LoginActivity.isValid(user, "admin1"));
+    }
+
+    @Test
+    public void wrongPassword() {
+        User user = new User("admin1", "admin1");
+        assertFalse(LoginActivity.isValid(user, "wrong"));
+    }
+
+    @Test
+    public void nullUser() {
+        assertFalse(LoginActivity.isValid(null, "admin1"));
+    }
+
+
+}
