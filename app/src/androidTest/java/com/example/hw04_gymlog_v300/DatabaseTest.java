@@ -21,7 +21,7 @@ import java.util.List;
 
 
 @RunWith(AndroidJUnit4.class)
-public class dbTest {
+public class DatabaseTest {
 
     private GymLogDatabase db;
     private GymLogDAO gymLogDao;

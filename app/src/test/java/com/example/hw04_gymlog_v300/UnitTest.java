@@ -11,7 +11,7 @@ import com.example.hw04_gymlog_v300.database.entities.User;
  *
  * @see <a href="http://d.android.com/tools/testing">Testing documentation</a>
  */
-public class unitTest {
+public class UnitTest {
     @Test
     public void validPassword() {
         User user = new User("admin1", "admin1");
