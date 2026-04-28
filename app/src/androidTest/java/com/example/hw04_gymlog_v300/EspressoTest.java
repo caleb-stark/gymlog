@@ -1,6 +1,5 @@
 package com.example.hw04_gymlog_v300;
 
-
 import static androidx.test.espresso.Espresso.onView;
 import static androidx.test.espresso.action.ViewActions.click;
 import static androidx.test.espresso.action.ViewActions.typeText;
